@@ -1,1 +1,0 @@
-Articles regarding how to properly maintain code, the system, and processes.
